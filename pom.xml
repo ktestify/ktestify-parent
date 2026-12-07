@@ -92,7 +92,7 @@
         <!-- ========================================= -->
         <central.publishing.plugin.version>0.12.0</central.publishing.plugin.version>
         <jacoco.plugin.version>0.8.16</jacoco.plugin.version>
-        <jib.maven.plugin.version>3.5.2</jib.maven.plugin.version>
+        <jib.maven.plugin.version>3.5.3</jib.maven.plugin.version>
         <maven.archetype.plugin.version>3.4.1</maven.archetype.plugin.version>
         <maven.compiler.plugin.version>3.16.0</maven.compiler.plugin.version>
         <maven.deploy.plugin.version>3.2.0</maven.deploy.plugin.version>
