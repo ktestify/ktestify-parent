@@ -80,7 +80,7 @@
         <snakeyaml.version>2.6</snakeyaml.version>
         <testcontainers.version>2.0.5</testcontainers.version>
         <typesafe.config.version>1.4.10</typesafe.config.version>
-        <xmlunit.version>2.14.0</xmlunit.version>
+        <xmlunit.version>2.14.1</xmlunit.version>
 
         <!-- ========================================= -->
         <!-- Tooling Versions                          -->
